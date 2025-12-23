@@ -1,4 +1,3 @@
-README.md
 # TicketBoss – Event Ticketing API
 
 ## Overview
@@ -12,3 +11,5 @@ It prevents over-booking using Optimistic Concurrency Control.
 ```bash
 npm install
 npm start
+
+
